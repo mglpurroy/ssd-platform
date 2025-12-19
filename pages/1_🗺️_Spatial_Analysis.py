@@ -105,7 +105,7 @@ with col2:
         "End Month",
         options=list(range(1, 13)),
         format_func=lambda x: datetime.date(2020, x, 1).strftime('%B'),
-        index=8,  # Default to September
+        index=10,  # Default to November
         key="end_month"
     )
 
